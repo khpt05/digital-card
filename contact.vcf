@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+N:김;기현;;;
+FN:김기현
+ORG:경운대학교;물리치료학과
+TITLE:조교수
+TEL;TYPE=CELL:+82-10-9505-0734
+TEL;TYPE=WORK,VOICE:+82-54-479-1335
+TEL;TYPE=WORK,FAX:+82-504-033-0734
+EMAIL;TYPE=INTERNET,WORK:khpt05@ikw.ac.kr
+URL:https://www.ikw.ac.kr
+ADR;TYPE=WORK:;;강동로 730;구미시 산동읍;경상북도;39160;대한
+ 민국
+NOTE:Kim\, Ki Hyun\, Ph.D. (이학박사)
+END:VCARD
